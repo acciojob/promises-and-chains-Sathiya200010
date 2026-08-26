@@ -26,7 +26,7 @@
 				return;
 			}
 			const myPromise= new promise((resolve,reject)=>{
-				setTimeOut(() =>{
+				setTimeout(() =>{
 					if(age>=18){
 						resolve();
 					}
@@ -36,10 +36,10 @@
 				},4000);
 			});		
 			myPromise.then(()=>{
-				alert("welcome"+ name +".You can vote");
+				alert("welcome"+ name +". You can vote");
 			});
 	.catch(() =>{
-		alert("Oh sorry Doe. You aren't old enough.");
+		alert("Oh sorry"+name+". You aren't old enough.");
 	});
 		}
 	</script>
