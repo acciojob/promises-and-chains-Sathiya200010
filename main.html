@@ -25,9 +25,9 @@
 				alert("Please enter valid details");
 				return;
 			}
-			const myPromise= new promise((resolve,reject)=>{
+			const myPromise= new promise((resolve, reject)=>{
 				setTimeout(() =>{
-					if(age>=18){
+					if(number(age)>18){
 						resolve();
 					}
 					else{
@@ -35,12 +35,13 @@
 						}
 				},4000);
 			});		
-			myPromise.then(()=>{
-				alert("welcome"+ name +". You can vote");
-			});
-	.catch(() =>{
-		alert("Oh sorry"+name+". You aren't old enough.");
-	});
+			myPromise
+				.then(() => {
+      alert("Welcome, " + name + ". You can vote.");
+    })
+    .catch(() => {
+      alert("Oh sorry " + name + ". You aren't old enough.");
+    });
 		}
 	</script>
   </body>
